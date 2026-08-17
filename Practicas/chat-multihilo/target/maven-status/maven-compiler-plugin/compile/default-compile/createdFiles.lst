@@ -1,0 +1,8 @@
+bo\edu\usfx\sockets\ServidorSecuencial.class
+bo\edu\usfx\sockets\ServidorMultihilo.class
+bo\edu\usfx\sockets\ManejadorUsuario.class
+bo\edu\usfx\sockets\ClienteChat.class
+bo\edu\usfx\sockets\ClienteBasico.class
+bo\edu\usfx\sockets\ServidorSalas.class
+bo\edu\usfx\sockets\Manejador.class
+bo\edu\usfx\sockets\Sala.class
