@@ -8,7 +8,7 @@ import java.util.concurrent.ConcurrentHashMap;
 import java.util.concurrent.atomic.AtomicInteger;
 
 public class ManejadorUsuario implements Runnable {
-    // Mapas globales compartidos thread-safe
+    
     public static final Map<String, Sala> SALAS = new ConcurrentHashMap<>();
     public static final Map<String, ManejadorUsuario> USUARIOS = new ConcurrentHashMap<>();
     public static final AtomicInteger CONTADOR_HISTORICO = new AtomicInteger(0);
@@ -30,7 +30,7 @@ public class ManejadorUsuario implements Runnable {
         return nick;
     }
 
-    // Sincronizado para evitar colisiones si dos hilos intentan escribir al mismo socket al mismo tiempo
+    
     public synchronized void enviarMensaje(String mensaje) {
         if (out != null) {
             out.println(mensaje);
@@ -45,7 +45,7 @@ public class ManejadorUsuario implements Runnable {
             this.out = escritor;
             USUARIOS.put(this.nick.toLowerCase(), this);
 
-            // Sala por defecto
+            
             Sala general = SALAS.computeIfAbsent("general", Sala::new);
             this.salaActual = general;
             general.agregarMiembro(this);
