@@ -5,7 +5,9 @@
 package ejercicio1;
 
 import java.io.BufferedReader;
+import java.io.IOException;
 import java.io.InputStreamReader;
+import java.io.PrintStream;
 import java.io.PrintWriter;
 import java.net.ServerSocket;
 import java.net.Socket;
@@ -15,25 +17,33 @@ import java.net.Socket;
  * @author PC
  */
 public class MigracionTCP {
-    ServerSocket servidor= new ServerSocket(5000);
+    int port = 5000;
+    ServerSocket server;
     while(true){
-    Socket cliente =servidor.accept();
-    BufferedReader in = new BufferedReader(new InputStreamReader(cliente.getInputStream()));
-    PrintWriter out = new PrintWriter(cliente.getOutputStream(), true);
-    String linea;
-    
-    if (pasaporte == int){
-           while((linea=in.readLine()) != null){
-            System.out.println("VALIDO: " +pais);
-            if(pais == "BOLIVIA"){
-                 pagonacional = 180*0.5;
-            System.out.println("Su descuento por ser persona nacional es de: " + pagonacional);    
-            }
-    }else{
-         while((linea=in.readLine()) != null){
-            System.out.println("INVALIDO");
+        try{
+            server = new ServerSocket(port);
+            System.out.println("Se inicio el servidor con exito");
+            Socket client;
+            PrintStream toClient;
+            client= server.accept();
+            BufferedReader fromClient = new BufferedReader(new InputStreamReader(client.getInputStream()));
+            System.out.println("Cleinte conectado");
+            String recibido= fromClient.readLine();
+            System.out.println("Cleinte envío un mensaje: " + recibido);
+            String respuesta= procesarSolicitud(recibido);
+            toClient.println(respuesta);
+        }catch (IOException ex){
+            System.out.print(ex.getMessage());
         }
     }
- 
+public static String procesarSolicitud(String cadena){
+    String [] comando=cadena.split(":");
+    if("123".equals(comando[1])){
+        return "valido:Bolivia";
+    }else{
+        return "invalido";
     }
+            
+}
+        
 }

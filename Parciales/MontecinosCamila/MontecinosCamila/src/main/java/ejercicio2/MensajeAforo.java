@@ -10,13 +10,28 @@ import java.io.Serializable;
  *
  * @author PC
  */
-public class MensajeAforo implements Serializable{
-    String puerta;
-    int personas;
+public class MensajeAforo implements Serializable {
+    private static final long serialVersionUID = 1L;
 
-    public MensajeAforo(String puerta, int personas) {
+    public enum Tipo {
+        SOLICITUD,
+        ACEPTADO,
+        RECHAZADO,
+        SALIDA
+    }
+
+    private Tipo tipo;
+    private String puerta;
+    private int personas;
+
+    public MensajeAforo(Tipo tipo, String puerta, int personas) {
+        this.tipo = tipo;
         this.puerta = puerta;
         this.personas = personas;
+    }
+
+    public Tipo getTipo() {
+        return tipo;
     }
 
     public String getPuerta() {
@@ -27,23 +42,8 @@ public class MensajeAforo implements Serializable{
         return personas;
     }
 
-    public void setPuerta(String puerta) {
-        this.puerta = puerta;
+    @Override
+    public String toString() {
+        return "MensajeAforo{" + "tipo=" + tipo + ", puerta='" + puerta + '\'' + ", personas=" + personas + '}';
     }
-
-    public void setPersonas(int personas) {
-        this.personas = personas;
-    }
-   JChannel canal = new JChannel();
-   canal.name("Puertas");
-   canal.setReceiver(new Receiver(){
-       public void viewAccepted (View aforo) {
-           System.out.println("Vista del aforo: " + aforo ); }
-       public void receive(Message msg) {
-           System.out.println(msg.getSrc() + ": " + msg.getObject());
-       }
-   });
-   canal.connect("AforoSIS258");
-    canal.send(new ObjectMessage(null, "Hola! " + nombre + "La capacidad del AFORO SIS258 es de: "+ aforoMaximo));
-    canal.close();
 }

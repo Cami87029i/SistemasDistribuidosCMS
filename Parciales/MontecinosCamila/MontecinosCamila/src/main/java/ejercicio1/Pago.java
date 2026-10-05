@@ -4,11 +4,13 @@
  */
 package ejercicio1;
 
+import java.io.Serializable;
+
 /**
  *
  * @author PC
  */
-public class Pago {
+public class Pago implements Serializable{
     boolean aprobado;
     String codigoAutorizacion;
     String motivo;
