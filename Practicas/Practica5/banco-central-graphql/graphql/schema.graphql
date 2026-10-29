@@ -1,0 +1,17 @@
+
+type Cotizacion{
+  id: ID!
+  fecha: String!
+  cotizacion: Float!
+  cotizacion_oficial: Float!
+}
+type Query{
+
+  obtenerCotizacion(fecha:String!): Cotizacion @field(resolver: "App\\GraphQL\\Queries\\CotizacionResolver@obtener")
+}
+type Mutation{
+  registrarCotizacion(
+    fecha:String!
+    cotizacion: Float!
+  ): Cotizacion! @create(model: "App\\Models\\Cotizacion")
+}
