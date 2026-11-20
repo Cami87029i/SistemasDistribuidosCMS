@@ -1,0 +1,75 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\usuario\\Desktop\\Universidad\\SextoSemestre\\SistemasDistribuidosCMS\\Practicas\\Practica6\\Multas\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A8CD957D-3221-C07F-A938-A3EA5CB3BB79}|C:\\Users\\usuario\\Desktop\\Universidad\\SextoSemestre\\SistemasDistribuidosCMS\\Practicas\\Practica6\\Multas\\WebSite1|c:\\users\\usuario\\desktop\\universidad\\sextosemestre\\sistemasdistribuidoscms\\practicas\\practica6\\multas\\website1\\multaforms.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8CD957D-3221-C07F-A938-A3EA5CB3BB79}|C:\\Users\\usuario\\Desktop\\Universidad\\SextoSemestre\\SistemasDistribuidosCMS\\Practicas\\Practica6\\Multas\\WebSite1|solutionrelative:website1\\multaforms.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8CD957D-3221-C07F-A938-A3EA5CB3BB79}|C:\\Users\\usuario\\Desktop\\Universidad\\SextoSemestre\\SistemasDistribuidosCMS\\Practicas\\Practica6\\Multas\\WebSite1|c:\\users\\usuario\\desktop\\universidad\\sextosemestre\\sistemasdistribuidoscms\\practicas\\practica6\\multas\\website1\\multaforms.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{A8CD957D-3221-C07F-A938-A3EA5CB3BB79}|C:\\Users\\usuario\\Desktop\\Universidad\\SextoSemestre\\SistemasDistribuidosCMS\\Practicas\\Practica6\\Multas\\WebSite1|solutionrelative:website1\\multaforms.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{980A6898-8FDC-A7BB-A695-68376E4E8FB1}|C:\\Users\\usuario\\Desktop\\Universidad\\SextoSemestre\\SistemasDistribuidosCMS\\Practicas\\Practica6\\Multas\\Multas|c:\\users\\usuario\\desktop\\universidad\\sextosemestre\\sistemasdistribuidoscms\\practicas\\practica6\\multas\\multas\\app_code\\webservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{980A6898-8FDC-A7BB-A695-68376E4E8FB1}|C:\\Users\\usuario\\Desktop\\Universidad\\SextoSemestre\\SistemasDistribuidosCMS\\Practicas\\Practica6\\Multas\\Multas|solutionrelative:multas\\app_code\\webservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MultaForms.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\Desktop\\Universidad\\SextoSemestre\\SistemasDistribuidosCMS\\Practicas\\Practica6\\Multas\\WebSite1\\MultaForms.aspx.cs",
+              "RelativeDocumentMoniker": "WebSite1\\MultaForms.aspx.cs",
+              "ToolTip": "C:\\Users\\usuario\\Desktop\\Universidad\\SextoSemestre\\SistemasDistribuidosCMS\\Practicas\\Practica6\\Multas\\WebSite1\\MultaForms.aspx.cs",
+              "RelativeToolTip": "WebSite1\\MultaForms.aspx.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAD4vxQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-19T20:58:59.456Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MultaForms.aspx",
+              "DocumentMoniker": "C:\\Users\\usuario\\Desktop\\Universidad\\SextoSemestre\\SistemasDistribuidosCMS\\Practicas\\Practica6\\Multas\\WebSite1\\MultaForms.aspx",
+              "RelativeDocumentMoniker": "WebSite1\\MultaForms.aspx",
+              "ToolTip": "C:\\Users\\usuario\\Desktop\\Universidad\\SextoSemestre\\SistemasDistribuidosCMS\\Practicas\\Practica6\\Multas\\WebSite1\\MultaForms.aspx",
+              "RelativeToolTip": "WebSite1\\MultaForms.aspx",
+              "LogicalView": "7651a702-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-11-19T20:53:35.109Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "WebService.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\Desktop\\Universidad\\SextoSemestre\\SistemasDistribuidosCMS\\Practicas\\Practica6\\Multas\\Multas\\App_Code\\WebService.cs",
+              "RelativeDocumentMoniker": "Multas\\App_Code\\WebService.cs",
+              "ToolTip": "C:\\Users\\usuario\\Desktop\\Universidad\\SextoSemestre\\SistemasDistribuidosCMS\\Practicas\\Practica6\\Multas\\Multas\\App_Code\\WebService.cs",
+              "RelativeToolTip": "Multas\\App_Code\\WebService.cs",
+              "ViewState": "AgIAAAoAAAAAMzMzMzMLwBoAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-19T20:49:05.824Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
